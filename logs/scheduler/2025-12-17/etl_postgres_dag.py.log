@@ -1,0 +1,1092 @@
+[2025-12-17T00:00:05.885+0000] {processor.py:161} INFO - Started process (PID=1696) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:00:05.886+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:00:05.888+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:00:05.888+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:00:06.458+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:00:06.486+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:00:06.485+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:00:06.505+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:00:06.504+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:00:06.523+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.644 seconds
+[2025-12-17T00:00:36.689+0000] {processor.py:161} INFO - Started process (PID=1702) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:00:36.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:00:36.692+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:00:36.692+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:00:37.150+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:00:37.178+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:00:37.177+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:00:37.206+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:00:37.206+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:00:37.242+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.560 seconds
+[2025-12-17T00:01:07.440+0000] {processor.py:161} INFO - Started process (PID=1708) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:01:07.441+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:01:07.444+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:01:07.443+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:01:07.951+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:01:07.980+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:01:07.979+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:01:07.999+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:01:07.999+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:01:08.016+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.584 seconds
+[2025-12-17T00:01:38.225+0000] {processor.py:161} INFO - Started process (PID=1714) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:01:38.226+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:01:38.228+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:01:38.228+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:01:38.729+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:01:38.769+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:01:38.768+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:01:38.788+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:01:38.788+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:01:38.807+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.594 seconds
+[2025-12-17T00:02:09.035+0000] {processor.py:161} INFO - Started process (PID=1720) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:02:09.037+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:02:09.040+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:02:09.040+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:02:09.431+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:02:09.604+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:02:09.603+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:02:09.621+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:02:09.621+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:02:09.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.619 seconds
+[2025-12-17T00:02:40.171+0000] {processor.py:161} INFO - Started process (PID=1726) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:02:40.183+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:02:40.214+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:02:40.212+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:02:43.627+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:02:43.757+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:02:43.755+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:02:43.879+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:02:43.879+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:02:43.975+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 3.873 seconds
+[2025-12-17T00:03:14.180+0000] {processor.py:161} INFO - Started process (PID=1732) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:03:14.183+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:03:14.194+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:03:14.192+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:03:15.297+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:03:15.367+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:03:15.367+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:03:15.405+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:03:15.405+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:03:15.429+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 1.280 seconds
+[2025-12-17T00:03:45.605+0000] {processor.py:161} INFO - Started process (PID=1738) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:03:45.606+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:03:45.609+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:03:45.609+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:03:46.101+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:03:46.129+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:03:46.128+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:03:46.147+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:03:46.147+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:03:46.164+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.566 seconds
+[2025-12-17T00:04:16.348+0000] {processor.py:161} INFO - Started process (PID=1744) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:04:16.349+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:04:16.352+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:04:16.351+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:04:16.798+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:04:16.823+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:04:16.823+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:04:16.842+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:04:16.842+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:04:16.859+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.518 seconds
+[2025-12-17T00:04:46.955+0000] {processor.py:161} INFO - Started process (PID=1750) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:04:46.957+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:04:46.962+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:04:46.960+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:04:47.417+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:04:47.448+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:04:47.448+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:04:47.467+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:04:47.467+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:04:47.486+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.539 seconds
+[2025-12-17T00:05:17.657+0000] {processor.py:161} INFO - Started process (PID=1759) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:05:17.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:05:17.661+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:05:17.659+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:05:18.126+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:05:18.399+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:05:18.399+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:05:18.419+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:05:18.419+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:05:18.436+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.786 seconds
+[2025-12-17T00:05:48.650+0000] {processor.py:161} INFO - Started process (PID=1765) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:05:48.651+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:05:48.653+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:05:48.653+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:05:49.185+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:05:49.213+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:05:49.212+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:05:49.233+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:05:49.233+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:05:49.249+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.606 seconds
+[2025-12-17T00:06:19.460+0000] {processor.py:161} INFO - Started process (PID=1771) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:06:19.461+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:06:19.464+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:06:19.463+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:06:19.918+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:06:19.945+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:06:19.945+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:06:19.963+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:06:19.963+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:06:19.980+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.527 seconds
+[2025-12-17T00:06:50.219+0000] {processor.py:161} INFO - Started process (PID=1777) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:06:50.220+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:06:50.222+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:06:50.221+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:06:50.661+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:06:50.685+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:06:50.685+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:06:50.713+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:06:50.712+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:06:50.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.518 seconds
+[2025-12-17T00:07:21.040+0000] {processor.py:161} INFO - Started process (PID=1783) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:07:21.041+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:07:21.043+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:07:21.043+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:07:21.600+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:07:21.624+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:07:21.624+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:07:21.643+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:07:21.642+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:07:21.660+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.628 seconds
+[2025-12-17T00:07:51.837+0000] {processor.py:161} INFO - Started process (PID=1789) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:07:51.838+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:07:51.840+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:07:51.840+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:07:52.320+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:07:52.347+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:07:52.346+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:07:52.364+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:07:52.364+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:07:52.379+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.550 seconds
+[2025-12-17T00:08:22.554+0000] {processor.py:161} INFO - Started process (PID=1795) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:08:22.555+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:08:22.558+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:08:22.557+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:08:22.910+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:08:23.103+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:08:23.102+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:08:23.123+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:08:23.123+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:08:23.141+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.593 seconds
+[2025-12-17T00:08:53.351+0000] {processor.py:161} INFO - Started process (PID=1801) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:08:53.352+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:08:53.354+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:08:53.354+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:08:53.980+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:08:54.007+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:08:54.007+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:08:54.033+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:08:54.033+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:08:54.050+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.706 seconds
+[2025-12-17T00:09:24.234+0000] {processor.py:161} INFO - Started process (PID=1807) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:09:24.235+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:09:24.238+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:09:24.237+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:09:24.716+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:09:24.761+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:09:24.760+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:09:24.783+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:09:24.783+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:09:24.808+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.580 seconds
+[2025-12-17T00:09:55.011+0000] {processor.py:161} INFO - Started process (PID=1813) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:09:55.012+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:09:55.014+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:09:55.014+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:09:55.588+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:09:55.615+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:09:55.615+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:09:55.635+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:09:55.635+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:09:55.653+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.648 seconds
+[2025-12-17T00:10:25.969+0000] {processor.py:161} INFO - Started process (PID=1819) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:10:25.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:10:25.978+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:10:25.977+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:10:26.423+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:10:26.452+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:10:26.451+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:10:26.470+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:10:26.470+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:10:26.486+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.539 seconds
+[2025-12-17T00:10:56.661+0000] {processor.py:161} INFO - Started process (PID=1825) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:10:56.661+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:10:56.663+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:10:56.663+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:10:57.157+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:10:57.186+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:10:57.186+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:10:57.203+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:10:57.203+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:10:57.220+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.566 seconds
+[2025-12-17T00:11:27.418+0000] {processor.py:161} INFO - Started process (PID=1831) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:11:27.419+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:11:27.420+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:11:27.420+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:11:27.727+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:11:27.892+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:11:27.892+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:11:27.909+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:11:27.909+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:11:27.926+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.514 seconds
+[2025-12-17T00:11:58.083+0000] {processor.py:161} INFO - Started process (PID=1837) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:11:58.084+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:11:58.086+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:11:58.085+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:11:58.559+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:11:58.588+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:11:58.587+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:11:58.606+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:11:58.606+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:11:58.623+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.547 seconds
+[2025-12-17T00:12:28.842+0000] {processor.py:161} INFO - Started process (PID=1843) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:12:28.843+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:12:28.845+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:12:28.845+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:12:29.299+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:12:29.327+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:12:29.327+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:12:29.348+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:12:29.348+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:12:29.366+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.530 seconds
+[2025-12-17T00:12:59.557+0000] {processor.py:161} INFO - Started process (PID=1849) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:12:59.559+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:12:59.575+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:12:59.575+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:13:00.179+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:13:00.207+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:13:00.207+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:13:00.227+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:13:00.227+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:13:00.247+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.700 seconds
+[2025-12-17T00:13:30.456+0000] {processor.py:161} INFO - Started process (PID=1855) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:13:30.457+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:13:30.460+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:13:30.459+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:13:30.910+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:13:30.938+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:13:30.937+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:13:30.956+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:13:30.956+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:13:30.974+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.528 seconds
+[2025-12-17T00:14:01.145+0000] {processor.py:161} INFO - Started process (PID=1861) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:14:01.146+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:14:01.148+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:14:01.148+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:14:01.597+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:14:01.626+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:14:01.626+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:14:01.644+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:14:01.643+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:14:01.659+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.522 seconds
+[2025-12-17T00:14:31.838+0000] {processor.py:161} INFO - Started process (PID=1867) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:14:31.839+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:14:31.842+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:14:31.841+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:14:32.158+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:14:32.330+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:14:32.329+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:14:32.349+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:14:32.349+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:14:32.367+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.536 seconds
+[2025-12-17T00:15:02.499+0000] {processor.py:161} INFO - Started process (PID=1873) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:15:02.500+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:15:02.503+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:15:02.502+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:15:03.001+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:15:03.032+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:15:03.031+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:15:03.055+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:15:03.054+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:15:03.075+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.584 seconds
+[2025-12-17T00:15:33.264+0000] {processor.py:161} INFO - Started process (PID=1879) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:15:33.265+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:15:33.268+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:15:33.267+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:15:33.725+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:15:33.753+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:15:33.753+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:15:33.771+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:15:33.771+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:15:33.788+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.530 seconds
+[2025-12-17T00:16:03.862+0000] {processor.py:161} INFO - Started process (PID=1885) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:16:03.863+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:16:03.865+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:16:03.864+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:16:04.353+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:16:04.381+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:16:04.381+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:16:04.401+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:16:04.400+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:16:04.418+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.563 seconds
+[2025-12-17T00:16:34.593+0000] {processor.py:161} INFO - Started process (PID=1891) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:16:34.594+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:16:34.597+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:16:34.597+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:16:35.058+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:16:35.084+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:16:35.084+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:16:35.104+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:16:35.104+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:16:35.120+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.535 seconds
+[2025-12-17T00:17:05.301+0000] {processor.py:161} INFO - Started process (PID=1897) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:17:05.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:17:05.304+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:17:05.304+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:17:05.970+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:17:06.000+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:17:05.999+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:17:06.018+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:17:06.018+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:17:06.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.743 seconds
+[2025-12-17T00:17:36.206+0000] {processor.py:161} INFO - Started process (PID=1903) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:17:36.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:17:36.208+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:17:36.208+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:17:36.560+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:17:36.855+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:17:36.855+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:17:36.873+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:17:36.873+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:17:36.889+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.690 seconds
+[2025-12-17T00:18:07.045+0000] {processor.py:161} INFO - Started process (PID=1909) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:18:07.046+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:18:07.048+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:18:07.048+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:18:07.523+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:18:07.550+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:18:07.550+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:18:07.568+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:18:07.568+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:18:07.584+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.545 seconds
+[2025-12-17T00:18:37.765+0000] {processor.py:161} INFO - Started process (PID=1915) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:18:37.766+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:18:37.769+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:18:37.768+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:18:38.252+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:18:38.286+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:18:38.285+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:18:38.307+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:18:38.307+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:18:38.324+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.565 seconds
+[2025-12-17T00:19:08.378+0000] {processor.py:161} INFO - Started process (PID=1921) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:19:08.379+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:19:08.381+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:19:08.381+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:19:08.903+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:19:08.932+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:19:08.932+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:19:08.951+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:19:08.951+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:19:08.966+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.593 seconds
+[2025-12-17T00:19:39.136+0000] {processor.py:161} INFO - Started process (PID=1927) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:19:39.137+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:19:39.139+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:19:39.138+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:19:39.574+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:19:39.604+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:19:39.604+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:19:39.622+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:19:39.622+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:19:39.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.511 seconds
+[2025-12-17T00:20:09.820+0000] {processor.py:161} INFO - Started process (PID=1933) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:20:09.821+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:20:09.823+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:20:09.823+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:20:10.254+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:20:10.282+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:20:10.281+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:20:10.299+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:20:10.299+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:20:10.316+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.502 seconds
+[2025-12-17T00:20:40.497+0000] {processor.py:161} INFO - Started process (PID=1939) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:20:40.497+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:20:40.499+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:20:40.499+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:20:40.972+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:20:41.003+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:20:41.002+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:20:41.020+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:20:41.020+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:20:41.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.546 seconds
+[2025-12-17T00:21:11.137+0000] {processor.py:161} INFO - Started process (PID=1945) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:21:11.138+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:21:11.140+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:21:11.140+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:21:11.596+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:21:11.625+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:21:11.624+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:21:11.642+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:21:11.642+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:21:11.659+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.528 seconds
+[2025-12-17T00:21:41.845+0000] {processor.py:161} INFO - Started process (PID=1951) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:21:41.846+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:21:41.848+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:21:41.848+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:21:42.315+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:21:42.342+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:21:42.342+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:21:42.362+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:21:42.362+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:21:42.379+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.540 seconds
+[2025-12-17T00:22:12.459+0000] {processor.py:161} INFO - Started process (PID=1957) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:22:12.460+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:22:12.462+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:22:12.461+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:22:12.997+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:22:13.022+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:22:13.022+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:22:13.041+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:22:13.041+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:22:13.057+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.606 seconds
+[2025-12-17T00:22:43.229+0000] {processor.py:161} INFO - Started process (PID=1963) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:22:43.230+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:22:43.232+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:22:43.231+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:22:43.720+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:22:43.754+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:22:43.754+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:22:43.775+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:22:43.774+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:22:43.794+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.571 seconds
+[2025-12-17T00:23:13.954+0000] {processor.py:161} INFO - Started process (PID=1969) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:23:13.955+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:23:13.957+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:23:13.957+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:23:14.407+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:23:14.435+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:23:14.435+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:23:14.453+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:23:14.453+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:23:14.469+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.522 seconds
+[2025-12-17T00:23:44.686+0000] {processor.py:161} INFO - Started process (PID=1975) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:23:44.687+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:23:44.689+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:23:44.689+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:23:45.152+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:23:45.181+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:23:45.181+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:23:45.201+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:23:45.200+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:23:45.217+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.537 seconds
+[2025-12-17T00:24:15.377+0000] {processor.py:161} INFO - Started process (PID=1981) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:24:15.378+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:24:15.380+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:24:15.380+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:24:15.823+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:24:15.848+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:24:15.848+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:24:15.865+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:24:15.865+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:24:15.881+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.510 seconds
+[2025-12-17T00:24:46.085+0000] {processor.py:161} INFO - Started process (PID=1987) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:24:46.086+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:24:46.088+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:24:46.088+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:24:46.551+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:24:46.579+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:24:46.579+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:24:46.602+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:24:46.602+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:24:46.621+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.543 seconds
+[2025-12-17T00:25:16.670+0000] {processor.py:161} INFO - Started process (PID=1993) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:25:16.671+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:25:16.675+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:25:16.674+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:25:17.141+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:25:17.170+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:25:17.169+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:25:17.193+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:25:17.193+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:25:17.211+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.549 seconds
+[2025-12-17T00:25:47.384+0000] {processor.py:161} INFO - Started process (PID=1999) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:25:47.386+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:25:47.388+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:25:47.388+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:25:47.854+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:25:47.884+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:25:47.884+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:25:47.902+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:25:47.902+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:25:47.919+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.544 seconds
+[2025-12-17T00:26:18.200+0000] {processor.py:161} INFO - Started process (PID=2005) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:26:18.201+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:26:18.203+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:26:18.203+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:26:18.641+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:26:18.672+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:26:18.671+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:26:18.693+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:26:18.692+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:26:18.709+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.516 seconds
+[2025-12-17T00:26:48.868+0000] {processor.py:161} INFO - Started process (PID=2011) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:26:48.869+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:26:48.871+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:26:48.871+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:26:49.342+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:26:49.369+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:26:49.369+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:26:49.387+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:26:49.387+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:26:49.406+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.544 seconds
+[2025-12-17T00:27:19.599+0000] {processor.py:161} INFO - Started process (PID=2017) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:27:19.600+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:27:19.602+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:27:19.602+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:27:20.203+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:27:20.236+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:27:20.235+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:27:20.262+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:27:20.262+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:27:20.279+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.687 seconds
+[2025-12-17T00:27:50.446+0000] {processor.py:161} INFO - Started process (PID=2023) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:27:50.447+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:27:50.449+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:27:50.449+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:27:50.952+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:27:50.983+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:27:50.983+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:27:51.006+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:27:51.006+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:27:51.024+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.584 seconds
+[2025-12-17T00:28:21.211+0000] {processor.py:161} INFO - Started process (PID=2029) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:28:21.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:28:21.214+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:28:21.213+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:28:21.678+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:28:21.705+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:28:21.705+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:28:21.727+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:28:21.726+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:28:21.744+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.541 seconds
+[2025-12-17T00:28:51.913+0000] {processor.py:161} INFO - Started process (PID=2035) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:28:51.914+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:28:51.915+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:28:51.915+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:28:52.350+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:28:52.378+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:28:52.378+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:28:52.397+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:28:52.396+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:28:52.413+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.507 seconds
+[2025-12-17T00:29:22.642+0000] {processor.py:161} INFO - Started process (PID=2041) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:29:22.643+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:29:22.645+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:29:22.644+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:29:23.139+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:29:23.170+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:29:23.170+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:29:23.193+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:29:23.192+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:29:23.218+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.583 seconds
+[2025-12-17T00:29:53.399+0000] {processor.py:161} INFO - Started process (PID=2047) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:29:53.400+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:29:53.403+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:29:53.402+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:29:53.880+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:29:53.911+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:29:53.911+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:29:53.930+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:29:53.930+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:29:53.948+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.558 seconds
+[2025-12-17T00:30:24.124+0000] {processor.py:161} INFO - Started process (PID=2053) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:30:24.125+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:30:24.127+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:30:24.126+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:30:24.661+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:30:24.689+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:30:24.688+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:30:24.709+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:30:24.708+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:30:24.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.610 seconds
+[2025-12-17T00:30:54.770+0000] {processor.py:161} INFO - Started process (PID=2059) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:30:54.771+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:30:54.773+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:30:54.773+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:30:55.236+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:30:55.262+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:30:55.262+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:30:55.281+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:30:55.280+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:30:55.299+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.535 seconds
+[2025-12-17T00:31:25.524+0000] {processor.py:161} INFO - Started process (PID=2065) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:31:25.525+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:31:25.528+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:31:25.527+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:31:26.016+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:31:26.042+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:31:26.042+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:31:26.061+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:31:26.061+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:31:26.077+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.561 seconds
+[2025-12-17T00:31:56.225+0000] {processor.py:161} INFO - Started process (PID=2071) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:31:56.227+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:31:56.229+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:31:56.229+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:31:56.763+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:31:56.800+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:31:56.800+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:31:56.829+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:31:56.829+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:31:56.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.632 seconds
+[2025-12-17T00:32:27.151+0000] {processor.py:161} INFO - Started process (PID=2077) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:32:27.152+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:32:27.154+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:32:27.154+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:32:27.612+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:32:27.646+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:32:27.646+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:32:27.664+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:32:27.664+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:32:27.682+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.537 seconds
+[2025-12-17T00:32:57.891+0000] {processor.py:161} INFO - Started process (PID=2083) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:32:57.892+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:32:57.894+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:32:57.894+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:32:58.387+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:32:58.423+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:32:58.423+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:32:58.440+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:32:58.440+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:32:58.456+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.572 seconds
+[2025-12-17T00:33:28.631+0000] {processor.py:161} INFO - Started process (PID=2089) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:33:28.632+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:33:28.634+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:33:28.634+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:33:29.094+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:33:29.121+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:33:29.120+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:33:29.140+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:33:29.139+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:33:29.158+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.533 seconds
+[2025-12-17T00:33:59.244+0000] {processor.py:161} INFO - Started process (PID=2095) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:33:59.245+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:33:59.247+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:33:59.246+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:33:59.694+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:33:59.722+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:33:59.722+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:33:59.741+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:33:59.741+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:33:59.756+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.519 seconds
+[2025-12-17T00:34:29.968+0000] {processor.py:161} INFO - Started process (PID=2101) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:34:29.969+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:34:29.975+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:34:29.974+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:34:31.292+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:34:31.403+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:34:31.403+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:34:31.445+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:34:31.445+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:34:31.470+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 1.521 seconds
+[2025-12-17T00:35:01.703+0000] {processor.py:161} INFO - Started process (PID=2107) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:35:01.741+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:35:01.783+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:35:01.765+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:35:02.814+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:35:02.883+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:35:02.883+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:35:02.924+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:35:02.924+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:35:02.952+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 1.259 seconds
+[2025-12-17T00:35:33.138+0000] {processor.py:161} INFO - Started process (PID=2113) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:35:33.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:35:33.144+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:35:33.144+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:35:33.614+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:35:33.644+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:35:33.644+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:35:33.662+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:35:33.661+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:35:33.677+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.547 seconds
+[2025-12-17T00:36:03.869+0000] {processor.py:161} INFO - Started process (PID=2119) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:36:03.870+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:36:03.872+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:36:03.872+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:36:04.391+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:36:04.423+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:36:04.423+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:36:04.443+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:36:04.443+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:36:04.460+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.598 seconds
+[2025-12-17T00:36:34.639+0000] {processor.py:161} INFO - Started process (PID=2125) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:36:34.640+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:36:34.642+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:36:34.642+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:36:35.110+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:36:35.139+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:36:35.138+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:36:35.157+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:36:35.157+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:36:35.176+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.545 seconds
+[2025-12-17T00:37:05.362+0000] {processor.py:161} INFO - Started process (PID=2131) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:37:05.363+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:37:05.366+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:37:05.365+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:37:05.833+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:37:05.862+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:37:05.862+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:37:05.881+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:37:05.881+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:37:05.915+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.561 seconds
+[2025-12-17T00:37:36.094+0000] {processor.py:161} INFO - Started process (PID=2137) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:37:36.095+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:37:36.097+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:37:36.097+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:37:36.663+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:37:36.696+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:37:36.696+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:37:36.716+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:37:36.716+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:37:36.733+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.646 seconds
+[2025-12-17T00:38:06.932+0000] {processor.py:161} INFO - Started process (PID=2143) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:38:06.933+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:38:06.935+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:38:06.934+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:38:07.532+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:38:07.565+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:38:07.565+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:38:07.586+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:38:07.586+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:38:07.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.677 seconds
+[2025-12-17T00:38:37.801+0000] {processor.py:161} INFO - Started process (PID=2149) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:38:37.802+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:38:37.805+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:38:37.804+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:38:38.734+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:38:38.781+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:38:38.780+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:38:38.813+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:38:38.813+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:38:38.846+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 1.052 seconds
+[2025-12-17T00:39:09.004+0000] {processor.py:161} INFO - Started process (PID=2155) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:39:09.005+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:39:09.007+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:39:09.007+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:39:09.577+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:39:09.602+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:39:09.601+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:39:09.620+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:39:09.620+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:39:09.637+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.640 seconds
+[2025-12-17T00:39:39.927+0000] {processor.py:161} INFO - Started process (PID=2161) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:39:39.928+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:39:39.930+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:39:39.930+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:39:40.389+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:39:40.430+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:39:40.430+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:39:40.451+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:39:40.451+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:39:40.468+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.558 seconds
+[2025-12-17T00:40:10.665+0000] {processor.py:161} INFO - Started process (PID=2167) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:40:10.666+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:40:10.672+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:40:10.672+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:40:11.250+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:40:11.276+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:40:11.275+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:40:11.294+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:40:11.294+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:40:11.313+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.656 seconds
+[2025-12-17T00:40:41.509+0000] {processor.py:161} INFO - Started process (PID=2173) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:40:41.511+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:40:41.513+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:40:41.513+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:40:42.059+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:40:42.089+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:40:42.088+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:40:42.106+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:40:42.106+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:40:42.123+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.624 seconds
+[2025-12-17T00:41:12.295+0000] {processor.py:161} INFO - Started process (PID=2179) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:41:12.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:41:12.300+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:41:12.299+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:41:12.819+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:41:12.848+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:41:12.847+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:41:12.866+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:41:12.866+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:41:12.883+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.596 seconds
+[2025-12-17T00:41:43.070+0000] {processor.py:161} INFO - Started process (PID=2185) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:41:43.071+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:41:43.073+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:41:43.072+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:41:43.504+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:41:43.529+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:41:43.529+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:41:43.546+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:41:43.545+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:41:43.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.497 seconds
+[2025-12-17T00:42:13.649+0000] {processor.py:161} INFO - Started process (PID=2191) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:42:13.649+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:42:13.651+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:42:13.651+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:42:14.561+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:42:14.586+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:42:14.586+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:42:14.605+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:42:14.604+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:42:14.620+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.978 seconds
+[2025-12-17T00:42:44.831+0000] {processor.py:161} INFO - Started process (PID=2197) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:42:44.832+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:42:44.834+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:42:44.834+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:42:45.264+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:42:45.292+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:42:45.292+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:42:45.311+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:42:45.311+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:42:45.327+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.503 seconds
+[2025-12-17T00:43:15.684+0000] {processor.py:161} INFO - Started process (PID=2203) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:43:15.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:43:15.688+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:43:15.688+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:43:16.500+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:43:16.528+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:43:16.528+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:43:16.549+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:43:16.549+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:43:16.565+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.888 seconds
+[2025-12-17T00:43:47.036+0000] {processor.py:161} INFO - Started process (PID=2209) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:43:47.037+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:43:47.041+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:43:47.041+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:43:47.608+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:43:47.640+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:43:47.639+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:43:47.659+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:43:47.659+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:43:47.675+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.647 seconds
+[2025-12-17T00:44:17.855+0000] {processor.py:161} INFO - Started process (PID=2215) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:44:17.856+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:44:17.858+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:44:17.858+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:44:18.325+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:44:18.361+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:44:18.361+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:44:18.379+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:44:18.379+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:44:18.402+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.554 seconds
+[2025-12-17T00:44:48.571+0000] {processor.py:161} INFO - Started process (PID=2221) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:44:48.572+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:44:48.574+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:44:48.574+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:44:49.039+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:44:49.065+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:44:49.064+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:44:49.083+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:44:49.082+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:44:49.102+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.539 seconds
+[2025-12-17T00:45:19.281+0000] {processor.py:161} INFO - Started process (PID=2227) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:45:19.282+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:45:19.284+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:45:19.283+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:45:19.739+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:45:19.767+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:45:19.766+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:45:19.785+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:45:19.785+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:45:19.803+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.529 seconds
+[2025-12-17T00:45:50.054+0000] {processor.py:161} INFO - Started process (PID=2233) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:45:50.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:45:50.060+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:45:50.059+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:45:50.543+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:45:50.576+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:45:50.575+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:45:50.599+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:45:50.599+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:45:50.615+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.569 seconds
+[2025-12-17T00:46:20.791+0000] {processor.py:161} INFO - Started process (PID=2239) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:46:20.792+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:46:20.793+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:46:20.793+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:46:21.282+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:46:21.310+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:46:21.310+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:46:21.329+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:46:21.329+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:46:21.345+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.561 seconds
+[2025-12-17T00:46:51.393+0000] {processor.py:161} INFO - Started process (PID=2245) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:46:51.394+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:46:51.396+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:46:51.396+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:46:51.874+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:46:51.909+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:46:51.909+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:46:51.929+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:46:51.929+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:46:51.950+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.564 seconds
+[2025-12-17T00:47:22.138+0000] {processor.py:161} INFO - Started process (PID=2251) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:47:22.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:47:22.141+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:47:22.141+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:47:22.581+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:47:22.607+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:47:22.607+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:47:22.626+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:47:22.626+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:47:22.643+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.512 seconds
+[2025-12-17T00:47:52.781+0000] {processor.py:161} INFO - Started process (PID=2257) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:47:52.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:47:52.784+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:47:52.784+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:47:53.294+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:47:53.324+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:47:53.324+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:47:53.343+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:47:53.343+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:47:53.362+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.587 seconds
+[2025-12-17T00:48:23.564+0000] {processor.py:161} INFO - Started process (PID=2263) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:48:23.566+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:48:23.568+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:48:23.568+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:48:24.039+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:48:24.067+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:48:24.067+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:48:24.087+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:48:24.086+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:48:24.106+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.556 seconds
+[2025-12-17T00:48:54.271+0000] {processor.py:161} INFO - Started process (PID=2269) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:48:54.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:48:54.274+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:48:54.274+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:48:54.756+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:48:54.784+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:48:54.784+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:48:54.806+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:48:54.806+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:48:54.824+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.560 seconds
+[2025-12-17T00:49:24.996+0000] {processor.py:161} INFO - Started process (PID=2275) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:49:24.997+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:49:24.999+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:49:24.998+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:49:25.494+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:49:25.521+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:49:25.521+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:49:25.541+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:49:25.541+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:49:25.559+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.570 seconds
+[2025-12-17T00:49:55.622+0000] {processor.py:161} INFO - Started process (PID=2281) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:49:55.623+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:49:55.626+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:49:55.625+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:49:56.056+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:49:56.082+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:49:56.082+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:49:56.100+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:49:56.100+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:49:56.118+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.504 seconds
+[2025-12-17T00:50:26.286+0000] {processor.py:161} INFO - Started process (PID=2287) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:50:26.287+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:50:26.288+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:50:26.288+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:50:26.739+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:50:26.766+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:50:26.766+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:50:26.783+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:50:26.783+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:50:26.799+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.519 seconds
+[2025-12-17T00:50:56.977+0000] {processor.py:161} INFO - Started process (PID=2293) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:50:56.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:50:56.980+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:50:56.980+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:50:57.462+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:50:57.490+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:50:57.490+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:50:57.510+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:50:57.510+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:50:57.525+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.555 seconds
+[2025-12-17T00:51:27.583+0000] {processor.py:161} INFO - Started process (PID=2299) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:51:27.584+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:51:27.586+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:51:27.585+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:51:28.020+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:51:28.048+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:51:28.048+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:51:28.066+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:51:28.066+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:51:28.084+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.507 seconds
+[2025-12-17T00:51:58.268+0000] {processor.py:161} INFO - Started process (PID=2305) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:51:58.269+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:51:58.271+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:51:58.271+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:51:58.932+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:51:58.959+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:51:58.959+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:51:58.979+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:51:58.979+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:51:58.996+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.734 seconds
+[2025-12-17T00:52:29.155+0000] {processor.py:161} INFO - Started process (PID=2311) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:52:29.156+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:52:29.158+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:52:29.157+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:52:29.581+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:52:29.608+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:52:29.608+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:52:29.626+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:52:29.626+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:52:29.643+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.495 seconds
+[2025-12-17T00:52:59.815+0000] {processor.py:161} INFO - Started process (PID=2317) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:52:59.816+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:52:59.819+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:52:59.818+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:53:00.500+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:53:00.528+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:53:00.527+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:53:00.546+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:53:00.545+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:53:00.562+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.754 seconds
+[2025-12-17T00:53:30.731+0000] {processor.py:161} INFO - Started process (PID=2323) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:53:30.732+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:53:30.735+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:53:30.734+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:53:31.179+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:53:31.206+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:53:31.205+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:53:31.224+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:53:31.224+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:53:31.240+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.517 seconds
+[2025-12-17T00:54:01.421+0000] {processor.py:161} INFO - Started process (PID=2329) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:54:01.422+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:54:01.424+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:54:01.424+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:54:01.874+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:54:01.939+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:54:01.939+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:54:01.957+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:54:01.957+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:54:01.972+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.558 seconds
+[2025-12-17T00:54:32.035+0000] {processor.py:161} INFO - Started process (PID=2335) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:54:32.036+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:54:32.038+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:54:32.037+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:54:32.512+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:54:32.541+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:54:32.540+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:54:32.558+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:54:32.558+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:54:32.577+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.548 seconds
+[2025-12-17T00:55:02.784+0000] {processor.py:161} INFO - Started process (PID=2341) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:55:02.785+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:55:02.786+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:55:02.786+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:55:03.221+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:55:03.248+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:55:03.247+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:55:03.267+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:55:03.266+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:55:03.283+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.506 seconds
+[2025-12-17T00:55:33.397+0000] {processor.py:161} INFO - Started process (PID=2347) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:55:33.398+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:55:33.400+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:55:33.400+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:55:33.864+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:55:33.891+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:55:33.890+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:55:33.910+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:55:33.910+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:55:33.927+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.536 seconds
+[2025-12-17T00:56:04.113+0000] {processor.py:161} INFO - Started process (PID=2353) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:56:04.114+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:56:04.116+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:56:04.115+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:56:04.573+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:56:04.598+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:56:04.597+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:56:04.615+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:56:04.615+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:56:04.632+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.526 seconds
+[2025-12-17T00:56:34.702+0000] {processor.py:161} INFO - Started process (PID=2359) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:56:34.703+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:56:34.705+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:56:34.705+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:56:35.135+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:56:35.160+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:56:35.159+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:56:35.177+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:56:35.177+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:56:35.195+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.499 seconds
+[2025-12-17T00:57:05.375+0000] {processor.py:161} INFO - Started process (PID=2365) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:57:05.376+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:57:05.379+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:57:05.378+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:57:05.923+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:57:05.951+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:57:05.950+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:57:05.970+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:57:05.970+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:57:05.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.623 seconds
+[2025-12-17T00:57:36.091+0000] {processor.py:161} INFO - Started process (PID=2371) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:57:36.092+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:57:36.094+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:57:36.094+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:57:36.603+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:57:36.632+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:57:36.632+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:57:36.651+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:57:36.651+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:57:36.671+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.588 seconds
+[2025-12-17T00:58:06.923+0000] {processor.py:161} INFO - Started process (PID=2377) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:58:06.924+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:58:06.925+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:58:06.925+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:58:07.470+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:58:07.497+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:58:07.497+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:58:07.516+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:58:07.515+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:58:07.532+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.615 seconds
+[2025-12-17T00:58:37.702+0000] {processor.py:161} INFO - Started process (PID=2383) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:58:37.703+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:58:37.705+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:58:37.704+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:58:38.264+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:58:38.293+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:58:38.292+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:58:38.310+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:58:38.310+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:58:38.327+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.631 seconds
+[2025-12-17T00:59:08.555+0000] {processor.py:161} INFO - Started process (PID=2389) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:59:08.555+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:59:08.557+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:59:08.557+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:59:08.991+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:59:09.018+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:59:09.018+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:59:09.036+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:59:09.036+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:59:09.053+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.505 seconds
+[2025-12-17T00:59:39.223+0000] {processor.py:161} INFO - Started process (PID=2395) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:59:39.224+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T00:59:39.226+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:59:39.226+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:59:39.654+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T00:59:39.681+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:59:39.681+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T00:59:39.699+0000] {logging_mixin.py:188} INFO - [2025-12-17T00:59:39.699+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T00:59:39.715+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.498 seconds
+[2025-12-17T01:00:09.886+0000] {processor.py:161} INFO - Started process (PID=2401) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:00:09.887+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:00:09.889+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:00:09.889+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:00:10.335+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:00:10.361+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:00:10.361+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:00:10.379+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:00:10.379+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:00:10.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.515 seconds
+[2025-12-17T01:00:40.517+0000] {processor.py:161} INFO - Started process (PID=2407) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:00:40.518+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:00:40.521+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:00:40.520+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:00:40.953+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:00:40.978+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:00:40.978+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:00:40.998+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:00:40.998+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:00:41.015+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.505 seconds
+[2025-12-17T01:01:11.230+0000] {processor.py:161} INFO - Started process (PID=2413) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:01:11.232+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:01:11.234+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:01:11.233+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:01:11.695+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:01:11.721+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:01:11.720+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:01:11.739+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:01:11.739+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:01:11.756+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.534 seconds
+[2025-12-17T01:01:41.883+0000] {processor.py:161} INFO - Started process (PID=2419) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:01:41.884+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:01:41.886+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:01:41.885+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:01:42.314+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:01:42.341+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:01:42.341+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:01:42.359+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:01:42.359+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:01:42.375+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.498 seconds
+[2025-12-17T01:02:12.551+0000] {processor.py:161} INFO - Started process (PID=2425) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:02:12.552+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:02:12.554+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:02:12.554+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:02:13.034+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:02:13.061+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:02:13.060+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:02:13.078+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:02:13.078+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:02:13.094+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.549 seconds
+[2025-12-17T01:02:43.207+0000] {processor.py:161} INFO - Started process (PID=2431) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:02:43.208+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:02:43.210+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:02:43.210+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:02:43.661+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:02:43.687+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:02:43.687+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:02:43.706+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:02:43.706+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:02:43.722+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.522 seconds
+[2025-12-17T01:03:14.107+0000] {processor.py:161} INFO - Started process (PID=2437) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:03:14.108+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:03:14.110+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:03:14.109+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:03:14.552+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:03:14.577+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:03:14.577+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:03:14.594+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:03:14.594+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:03:14.610+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.509 seconds
+[2025-12-17T01:03:44.778+0000] {processor.py:161} INFO - Started process (PID=2443) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:03:44.780+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:03:44.785+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:03:44.784+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:03:45.279+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:03:45.306+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:03:45.306+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:03:45.328+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:03:45.327+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:03:45.344+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.574 seconds
+[2025-12-17T01:04:15.559+0000] {processor.py:161} INFO - Started process (PID=2449) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:04:15.561+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:04:15.564+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:04:15.563+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:04:16.306+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:04:16.334+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:04:16.334+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:04:16.353+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:04:16.353+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:04:16.370+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.823 seconds
+[2025-12-17T01:04:46.573+0000] {processor.py:161} INFO - Started process (PID=2455) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:04:46.574+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:04:46.576+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:04:46.576+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:04:47.036+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:04:47.071+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:04:47.071+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:04:47.090+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:04:47.090+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:04:47.107+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.540 seconds
+[2025-12-17T01:05:17.292+0000] {processor.py:161} INFO - Started process (PID=2461) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:05:17.293+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:05:17.295+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:05:17.295+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:05:17.754+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:05:17.780+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:05:17.780+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:05:17.798+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:05:17.797+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:05:17.813+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.529 seconds
+[2025-12-17T01:05:47.870+0000] {processor.py:161} INFO - Started process (PID=2467) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:05:47.871+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:05:47.872+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:05:47.872+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:05:48.333+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:05:48.364+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:05:48.364+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:05:48.385+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:05:48.384+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:05:48.403+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.541 seconds
+[2025-12-17T01:06:18.612+0000] {processor.py:161} INFO - Started process (PID=2473) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:06:18.613+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:06:18.616+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:06:18.615+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:06:19.100+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:06:19.129+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:06:19.129+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:06:19.151+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:06:19.151+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:06:19.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.568 seconds
+[2025-12-17T01:06:49.312+0000] {processor.py:161} INFO - Started process (PID=2479) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:06:49.313+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:06:49.315+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:06:49.315+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:06:49.779+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:06:49.806+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:06:49.806+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:06:49.826+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:06:49.826+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:06:49.844+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.539 seconds
+[2025-12-17T01:07:20.040+0000] {processor.py:161} INFO - Started process (PID=2485) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:07:20.041+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:07:20.043+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:07:20.043+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:07:20.505+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:07:20.543+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:07:20.543+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:07:20.566+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:07:20.566+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:07:20.588+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.555 seconds
+[2025-12-17T01:07:50.680+0000] {processor.py:161} INFO - Started process (PID=2491) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:07:50.680+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:07:50.682+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:07:50.682+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:07:51.165+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:07:51.194+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:07:51.194+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:07:51.215+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:07:51.214+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:07:51.237+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.564 seconds
+[2025-12-17T01:08:21.474+0000] {processor.py:161} INFO - Started process (PID=2497) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:08:21.475+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:08:21.477+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:08:21.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:08:22.097+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:08:22.137+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:08:22.135+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:08:22.161+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:08:22.161+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:08:22.180+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.712 seconds
+[2025-12-17T01:08:52.421+0000] {processor.py:161} INFO - Started process (PID=2503) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:08:52.422+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:08:52.425+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:08:52.424+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:08:53.064+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:08:53.104+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:08:53.103+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:08:53.127+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:08:53.126+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:08:53.147+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.734 seconds
+[2025-12-17T01:09:23.323+0000] {processor.py:161} INFO - Started process (PID=2509) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:23.324+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:09:23.326+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:23.326+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:23.820+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:23.847+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:23.846+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:09:23.865+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:23.865+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:09:23.886+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.569 seconds
+[2025-12-17T01:09:54.074+0000] {processor.py:161} INFO - Started process (PID=2515) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:54.075+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:09:54.079+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:54.079+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:54.685+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:54.732+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:54.732+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:09:54.754+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:54.754+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:09:54.781+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.715 seconds
+[2025-12-17T01:09:55.907+0000] {processor.py:161} INFO - Started process (PID=2521) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:55.908+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:09:55.909+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:55.909+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:56.457+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:56.505+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:56.505+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:09:56.525+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:56.524+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:09:56.546+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.645 seconds
+[2025-12-17T01:09:59.552+0000] {processor.py:161} INFO - Started process (PID=2527) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:09:59.553+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:09:59.555+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:09:59.555+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:10:00.140+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:10:00.176+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:10:00.175+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:10:00.206+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:10:00.205+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:10:00.230+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.685 seconds
+[2025-12-17T01:10:30.422+0000] {processor.py:161} INFO - Started process (PID=2533) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:10:30.424+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:10:30.426+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:10:30.426+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:10:30.958+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:10:30.988+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:10:30.988+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:10:31.012+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:10:31.011+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:10:31.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.619 seconds
+[2025-12-17T01:11:01.223+0000] {processor.py:161} INFO - Started process (PID=2539) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:11:01.224+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:11:01.226+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:11:01.226+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:11:01.681+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:11:01.709+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:11:01.709+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:11:01.726+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:11:01.726+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:11:01.745+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.530 seconds
+[2025-12-17T01:11:31.927+0000] {processor.py:161} INFO - Started process (PID=2545) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:11:31.928+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:11:31.929+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:11:31.929+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:11:32.406+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:11:32.432+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:11:32.431+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:11:32.449+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:11:32.449+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:11:32.466+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.546 seconds
+[2025-12-17T01:12:02.747+0000] {processor.py:161} INFO - Started process (PID=2551) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:12:02.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:12:02.750+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:12:02.750+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:12:03.390+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:12:03.420+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:12:03.420+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:12:03.438+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:12:03.438+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:12:03.458+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.729 seconds
+[2025-12-17T01:26:56.866+0000] {processor.py:161} INFO - Started process (PID=164) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:26:56.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:26:56.877+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:26:56.874+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:26:57.928+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:26:57.978+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:26:57.977+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:26:58.024+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:26:58.023+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:26:58.055+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 1.205 seconds
+[2025-12-17T01:27:31.637+0000] {processor.py:161} INFO - Started process (PID=170) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:27:31.858+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:27:32.707+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:27:32.590+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:27:35.663+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:27:39.061+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:27:39.060+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:27:39.085+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:27:39.084+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:27:39.109+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 9.474 seconds
+[2025-12-17T01:28:09.861+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:28:09.863+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:28:09.866+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:28:09.865+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:28:10.322+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:28:10.359+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:28:10.358+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:28:10.385+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:28:10.384+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:28:10.407+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.559 seconds
+[2025-12-17T01:28:40.534+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:28:40.536+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:28:40.538+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:28:40.538+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:28:40.893+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:28:40.934+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:28:40.934+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:28:41.201+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:28:41.200+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:28:41.218+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.692 seconds
+[2025-12-17T01:29:11.490+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:29:11.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:29:11.493+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:29:11.493+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:29:11.786+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:29:11.816+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:29:11.816+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:29:11.838+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:29:11.838+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:29:11.856+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.372 seconds
+[2025-12-17T01:29:41.940+0000] {processor.py:161} INFO - Started process (PID=194) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:29:41.941+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:29:41.946+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:29:41.945+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:29:42.422+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:29:42.462+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:29:42.462+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:29:42.492+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:29:42.492+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:29:42.523+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.599 seconds
+[2025-12-17T01:30:12.711+0000] {processor.py:161} INFO - Started process (PID=200) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:30:12.713+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:30:12.715+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:30:12.714+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:30:13.081+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:30:13.121+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:30:13.120+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:30:13.149+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:30:13.148+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:30:13.178+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.474 seconds
+[2025-12-17T01:30:43.354+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:30:43.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:30:43.357+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:30:43.357+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:30:43.721+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:30:43.766+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:30:43.765+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:30:43.793+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:30:43.793+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:30:43.813+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.464 seconds
+[2025-12-17T01:31:13.986+0000] {processor.py:161} INFO - Started process (PID=212) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:31:13.987+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:31:13.989+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:31:13.988+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:31:14.291+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:31:14.325+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:31:14.324+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:31:14.348+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:31:14.348+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:31:14.367+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.390 seconds
+[2025-12-17T01:31:44.554+0000] {processor.py:161} INFO - Started process (PID=218) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:31:44.555+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:31:44.557+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:31:44.557+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:31:44.851+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:31:44.886+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:31:44.886+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:31:45.057+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:31:45.057+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:31:45.073+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.528 seconds
+[2025-12-17T01:32:15.284+0000] {processor.py:161} INFO - Started process (PID=224) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:32:15.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:32:15.287+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:32:15.286+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:32:15.588+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:32:15.626+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:32:15.626+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:32:15.650+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:32:15.649+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:32:15.669+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.392 seconds
+[2025-12-17T01:32:45.864+0000] {processor.py:161} INFO - Started process (PID=230) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:32:45.870+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:32:45.874+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:32:45.873+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:32:46.254+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:32:46.306+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:32:46.305+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:32:46.331+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:32:46.331+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:32:46.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.501 seconds
+[2025-12-17T01:33:16.555+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:33:16.556+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_postgres_dag.py for tasks to queue
+[2025-12-17T01:33:16.558+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:33:16.558+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:33:16.875+0000] {processor.py:840} INFO - DAG(s) 'etl_postgres_dag' retrieved from /opt/airflow/dags/etl_postgres_dag.py
+[2025-12-17T01:33:16.914+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:33:16.914+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-17T01:33:16.937+0000] {logging_mixin.py:188} INFO - [2025-12-17T01:33:16.937+0000] {dag.py:3947} INFO - Setting next_dagrun for etl_postgres_dag to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-17T01:33:16.955+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_postgres_dag.py took 0.407 seconds

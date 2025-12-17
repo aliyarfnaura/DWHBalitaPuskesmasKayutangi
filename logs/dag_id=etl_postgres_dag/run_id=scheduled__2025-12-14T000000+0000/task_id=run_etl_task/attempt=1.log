@@ -1,0 +1,82 @@
+[2025-12-15T04:00:50.276+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-15T04:00:50.378+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_postgres_dag.run_etl_task scheduled__2025-12-14T00:00:00+00:00 [queued]>
+[2025-12-15T04:00:50.393+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_postgres_dag.run_etl_task scheduled__2025-12-14T00:00:00+00:00 [queued]>
+[2025-12-15T04:00:50.394+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-12-15T04:00:50.412+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_etl_task> on 2025-12-14 00:00:00+00:00
+[2025-12-15T04:00:50.462+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=260) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-12-15T04:00:50.443+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'etl_postgres_dag', 'run_etl_task', 'scheduled__2025-12-14T00:00:00+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/etl_postgres_dag.py', '--cfg-path', '/tmp/tmpc2uw_lqx']
+[2025-12-15T04:00:50.469+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask run_etl_task
+[2025-12-15T04:00:50.469+0000] {standard_task_runner.py:64} INFO - Started process 262 to run task
+[2025-12-15T04:00:50.534+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-12-15T04:00:50.818+0000] {task_command.py:426} INFO - Running <TaskInstance: etl_postgres_dag.run_etl_task scheduled__2025-12-14T00:00:00+00:00 [running]> on host c234f1d9f8e7
+[2025-12-15T04:00:51.196+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='etl_postgres_dag' AIRFLOW_CTX_TASK_ID='run_etl_task' AIRFLOW_CTX_EXECUTION_DATE='2025-12-14T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-14T00:00:00+00:00'
+[2025-12-15T04:00:51.197+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-15T04:00:53.258+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-15T04:00:53.260+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/etl.py", line 53, in run_etl
+    os.makedirs(path, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/app/data_lake'
+[2025-12-15T04:00:53.421+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=etl_postgres_dag, task_id=run_etl_task, run_id=scheduled__2025-12-14T00:00:00+00:00, execution_date=20251214T000000, start_date=20251215T040050, end_date=20251215T040053
+[2025-12-15T04:00:53.456+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 10 for task run_etl_task ([Errno 13] Permission denied: '/app/data_lake'; 262)
+[2025-12-15T04:00:53.507+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-12-15T04:00:53.571+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-12-15T04:00:53.575+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-12-15T13:47:50.671+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-15T13:47:50.802+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_postgres_dag.run_etl_task scheduled__2025-12-14T00:00:00+00:00 [queued]>
+[2025-12-15T13:47:50.810+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_postgres_dag.run_etl_task scheduled__2025-12-14T00:00:00+00:00 [queued]>
+[2025-12-15T13:47:50.811+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-12-15T13:47:50.824+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_etl_task> on 2025-12-14 00:00:00+00:00
+[2025-12-15T13:47:50.848+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'etl_postgres_dag', 'run_etl_task', 'scheduled__2025-12-14T00:00:00+00:00', '--job-id', '26', '--raw', '--subdir', 'DAGS_FOLDER/etl_postgres_dag.py', '--cfg-path', '/tmp/tmpwj6klwh5']
+[2025-12-15T13:47:50.852+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=6114) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-12-15T13:47:50.860+0000] {standard_task_runner.py:91} INFO - Job 26: Subtask run_etl_task
+[2025-12-15T13:47:50.860+0000] {standard_task_runner.py:64} INFO - Started process 6116 to run task
+[2025-12-15T13:47:50.918+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-12-15T13:47:51.098+0000] {task_command.py:426} INFO - Running <TaskInstance: etl_postgres_dag.run_etl_task scheduled__2025-12-14T00:00:00+00:00 [running]> on host 8fe7d2e98ce4
+[2025-12-15T13:47:52.015+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='etl_postgres_dag' AIRFLOW_CTX_TASK_ID='run_etl_task' AIRFLOW_CTX_EXECUTION_DATE='2025-12-14T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-14T00:00:00+00:00'
+[2025-12-15T13:47:52.020+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-15T13:47:52.077+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-15T13:47:52.077+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/etl.py", line 69, in run_etl
+    os.makedirs(path, exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 225, in makedirs
+PermissionError: [Errno 13] Permission denied: '/app/data_lake'
+[2025-12-15T13:47:52.116+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=etl_postgres_dag, task_id=run_etl_task, run_id=scheduled__2025-12-14T00:00:00+00:00, execution_date=20251214T000000, start_date=20251215T134750, end_date=20251215T134752
+[2025-12-15T13:47:52.134+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 26 for task run_etl_task ([Errno 13] Permission denied: '/app/data_lake'; 6116)
+[2025-12-15T13:47:52.174+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-12-15T13:47:52.192+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-12-15T13:47:52.194+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

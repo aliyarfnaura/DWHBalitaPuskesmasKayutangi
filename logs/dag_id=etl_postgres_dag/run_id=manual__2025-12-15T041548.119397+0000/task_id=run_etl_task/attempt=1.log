@@ -1,0 +1,55 @@
+[2025-12-15T04:15:50.255+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-15T04:15:50.317+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_postgres_dag.run_etl_task manual__2025-12-15T04:15:48.119397+00:00 [queued]>
+[2025-12-15T04:15:50.329+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_postgres_dag.run_etl_task manual__2025-12-15T04:15:48.119397+00:00 [queued]>
+[2025-12-15T04:15:50.330+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-12-15T04:15:50.346+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_etl_task> on 2025-12-15 04:15:48.119397+00:00
+[2025-12-15T04:15:50.366+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=440) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-12-15T04:15:50.368+0000] {standard_task_runner.py:64} INFO - Started process 442 to run task
+[2025-12-15T04:15:50.365+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'etl_postgres_dag', 'run_etl_task', 'manual__2025-12-15T04:15:48.119397+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/etl_postgres_dag.py', '--cfg-path', '/tmp/tmpdoi341dt']
+[2025-12-15T04:15:50.369+0000] {standard_task_runner.py:91} INFO - Job 12: Subtask run_etl_task
+[2025-12-15T04:15:50.392+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-12-15T04:15:50.472+0000] {task_command.py:426} INFO - Running <TaskInstance: etl_postgres_dag.run_etl_task manual__2025-12-15T04:15:48.119397+00:00 [running]> on host c234f1d9f8e7
+[2025-12-15T04:15:51.202+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='etl_postgres_dag' AIRFLOW_CTX_TASK_ID='run_etl_task' AIRFLOW_CTX_EXECUTION_DATE='2025-12-15T04:15:48.119397+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-15T04:15:48.119397+00:00'
+[2025-12-15T04:15:51.203+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-15T04:15:51.231+0000] {logging_mixin.py:188} INFO - [1] Membaca RAW data...
+[2025-12-15T04:15:51.948+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-15T04:15:51.949+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/etl.py", line 56, in run_etl
+    df_raw = pd.read_excel(SOURCE_FILE, engine="openpyxl")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/excel/_base.py", line 504, in read_excel
+    io = ExcelFile(
+         ^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/excel/_base.py", line 1580, in __init__
+    self._reader = self._engines[engine](
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/excel/_openpyxl.py", line 553, in __init__
+    super().__init__(
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/excel/_base.py", line 572, in __init__
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pandas/io/common.py", line 872, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\dw_ml_project\\data\\TRIWULAN DATASET.xlsx'
+[2025-12-15T04:15:52.009+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=etl_postgres_dag, task_id=run_etl_task, run_id=manual__2025-12-15T04:15:48.119397+00:00, execution_date=20251215T041548, start_date=20251215T041550, end_date=20251215T041552
+[2025-12-15T04:15:52.024+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 12 for task run_etl_task ([Errno 2] No such file or directory: 'D:\\dw_ml_project\\data\\TRIWULAN DATASET.xlsx'; 442)
+[2025-12-15T04:15:52.070+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-12-15T04:15:52.090+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-12-15T04:15:52.093+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

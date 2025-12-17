@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+psycopg2-binary
+pyarrow
+openpyxl
+scikit-learn
+imbalanced-learn
+joblib
+streamlit
